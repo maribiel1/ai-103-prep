@@ -35,7 +35,7 @@ odblokowujących **AB-100** (Expert). To jedyny prerekwizyt, jakiego potrzebujes
 
 | Domena | Waga | Katalog |
 |---|---|---|
-| 1. Plan and manage an Azure AI solution | 25–30% | [`01-plan-manage/`](01-plan-manage/) |
+| 1. Plan and manage an Azure AI solution | 25–30% | [`01-plan-manage/`](01-plan-manage/) · 📘 [opracowanie](01-plan-manage/materialy/) |
 | 2. Implement generative AI and agentic solutions | 30–35% | [`02-genai-agents/`](02-genai-agents/) |
 | 3. Implement computer vision solutions | 10–15% | [`03-computer-vision/`](03-computer-vision/) |
 | 4. Implement text analysis solutions | 10–15% | [`04-text-analysis/`](04-text-analysis/) |

@@ -3,6 +3,9 @@
 > Domena 1 — Plan and manage an Azure AI solution · 25-30% · Tydzień 2
 > Status: ☐ nieprzerobione ☐ w trakcie ☐ przerobione ☐ powtórzone
 
+> 📘 **Opracowanie merytoryczne:** [`materialy/03-security.md`](materialy/03-security.md)
+> Czytaj je, potem wróć tutaj i napisz notatkę własnymi słowami — bez zaglądania.
+
 ## Do opanowania
 
 - [ ] Managed identity — system-assigned vs user-assigned, kiedy która

@@ -3,6 +3,9 @@
 > Domena 1 — Plan and manage an Azure AI solution · 25-30% · Tydzień 3
 > Status: ☐ nieprzerobione ☐ w trakcie ☐ przerobione ☐ powtórzone
 
+> 📘 **Opracowanie merytoryczne:** [`materialy/05-responsible-ai.md`](materialy/05-responsible-ai.md)
+> Czytaj je, potem wróć tutaj i napisz notatkę własnymi słowami — bez zaglądania.
+
 ## Do opanowania
 
 - [ ] Filtry bezpieczeństwa i guardraile — poziomy, konfiguracja, co realnie blokują

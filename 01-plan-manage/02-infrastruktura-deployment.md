@@ -3,6 +3,9 @@
 > Domena 1 — Plan and manage an Azure AI solution · 25-30% · Tydzień 2
 > Status: ☐ nieprzerobione ☐ w trakcie ☐ przerobione ☐ powtórzone
 
+> 📘 **Opracowanie merytoryczne:** [`materialy/02-infrastruktura-deployment.md`](materialy/02-infrastruktura-deployment.md)
+> Czytaj je, potem wróć tutaj i napisz notatkę własnymi słowami — bez zaglądania.
+
 ## Do opanowania
 
 - [ ] Projekt Foundry i hub — struktura, relacja między nimi, co gdzie mieszka
